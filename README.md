@@ -63,3 +63,7 @@ Kaikkea hankkeessa tuotettua tekstiä ja Vanhan testamentin tekstiin tehtyjä uu
 
 **2. Koodi ja ohjelmisto (MIT)**
 Itse ULA-sovellus ja sen lähdekoodi julkaistaan avoimella **MIT-lisenssillä**. Saat käyttää ja muokata koodia vapaasti myös kaupallisissa hankkeissa. (Katso tarkemmat tiedot `LICENSE`-tiedostosta).
+
+---
+
+Palautetta ja virheilmoituksia voi lähettää osoitteeseen [ula.puhuu@gmail.com](mailto:ula.puhuu@gmail.com?subject=ULA-palaute).
